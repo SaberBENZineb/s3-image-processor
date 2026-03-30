@@ -14,7 +14,7 @@ Main objective:
 This design minimizes server management, scales automatically, and applies security best practices for file upload workflows.
 
 ## 2) High-Level Architecture
-
+![Alt text](https://github.com/SaberBENZineb/s3-image-processor/blob/main/SAA.png)
 ```mermaid
 flowchart LR
 	Client[Client Application]
